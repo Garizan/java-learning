@@ -15,18 +15,31 @@ Java — высокоуровневый, строго типизированны
 
 ## 2. Что такое JVM?
 
+<details>
+<summary>Показать ответ</summary>
+
 JVM (Java Virtual Machine) — виртуальная машина,
 которая выполняет Java-байт-код.
 
 Она отвечает за выполнение программы, управление памятью
 и сборку мусора.
 
+</details>
+
 ## 3. Что такое JRE?
+
+<details>
+<summary>Показать ответ</summary>
 
 JRE (Java Runtime Environment) — среда выполнения
 Java-приложений, включающая JVM и необходимые библиотеки.
 
+</details>
+
 ## 4. Что такое JDK?
+
+<details>
+<summary>Показать ответ</summary>
 
 JDK (Java Development Kit) — набор инструментов
 для разработки Java-приложений.
@@ -34,7 +47,12 @@ JDK (Java Development Kit) — набор инструментов
 Включает среду выполнения, компилятор javac
 и другие инструменты разработки.
 
+</details>
+
 ## 5. Чем отличаются JDK, JRE и JVM?
+
+<details>
+<summary>Показать ответ</summary>
 
 - JDK — разработка и запуск приложений.
 - JRE — запуск приложений.
@@ -43,7 +61,12 @@ JDK (Java Development Kit) — набор инструментов
 В современных версиях Java отдельный JRE
 не всегда распространяется.
 
+</details>
+
 ## 6. Как выполняется Java-программа?
+
+<details>
+<summary>Показать ответ</summary>
 
 1. Программист создаёт файл Main.java.
 2. Компилятор javac преобразует код в байт-код.
@@ -54,12 +77,22 @@ JDK (Java Development Kit) — набор инструментов
 Main.java -> javac -> Main.class -> JVM
 ```
 
+</details>
+
 ## 7. Что такое Bytecode?
+
+<details>
+<summary>Показать ответ</summary>
 
 Байт-код — промежуточное представление Java-программы,
 которое выполняется JVM.
 
+</details>
+
 ## 8. Почему Java является платформенно независимой?
+
+<details>
+<summary>Показать ответ</summary>
 
 Java компилируется в байт-код, который может выполняться
 на разных операционных системах при наличии
@@ -67,7 +100,12 @@ Java компилируется в байт-код, который может в
 
 Принцип: Write Once, Run Anywhere.
 
+</details>
+
 ## 9. Что такое JIT Compiler?
+
+<details>
+<summary>Показать ответ</summary>
 
 JIT (Just-In-Time Compiler) — компилятор,
 который во время выполнения преобразует часто
@@ -75,13 +113,23 @@ JIT (Just-In-Time Compiler) — компилятор,
 
 Это повышает производительность приложения.
 
+</details>
+
 ## 10. Что такое Garbage Collector?
+
+<details>
+<summary>Показать ответ</summary>
 
 Garbage Collector — механизм автоматического
 управления памятью, освобождающий память объектов,
 которые больше недостижимы.
 
+</details>
+
 ## 11. Чем отличаются Stack и Heap?
+
+<details>
+<summary>Показать ответ</summary>
 
 Stack хранит кадры вызовов методов,
 локальные переменные и ссылки.
@@ -90,11 +138,21 @@ Heap используется для хранения объектов и мас
 
 Это упрощённая модель организации памяти JVM.
 
+</details>
+
 ## 12. Что такое ClassLoader?
+
+<details>
+<summary>Показать ответ</summary>
 
 ClassLoader — механизм JVM, отвечающий за загрузку классов.
 
+</details>
+
 ## 13. Что означает public static void main?
+
+<details>
+<summary>Показать ответ</summary>
 
 ```java
 public static void main(String[] args) {
@@ -107,15 +165,27 @@ public static void main(String[] args) {
 - main — стандартная точка входа в программу.
 - args — аргументы командной строки.
 
+</details>
+
 ## 14. Чем отличается ошибка компиляции от ошибки выполнения?
+
+<details>
+<summary>Показать ответ</summary>
 
 Ошибка компиляции возникает до запуска программы.
 
 Ошибка выполнения возникает во время работы программы.
 
+</details>
+
 ## 15. Как скомпилировать и запустить Java-программу?
+
+<details>
+<summary>Показать ответ</summary>
 
 ```bash
 javac Main.java
 java Main
 ```
+
+</details>
