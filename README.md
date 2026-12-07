@@ -35,13 +35,16 @@
 ### Collections Framework
 
 14. [Collections Framework](interview/14-collections.md)
-15. [Comparable and Comparator](interview/15-comparable-and-comparator.md)
-16. [Queue and Deque](interview/16-queue-and-deque.md)
 
-### Functional Programming
+### Stream API and Algorithms
 
-17. [Lambda Expressions](interview/17-lambda-expressions.md)
-18. [Functional Interfaces](interview/18-functional-interfaces.md)
+15. [Stream API and Optional](interview/15-advancedStreamApi.md)
+16. [Algorithms](interview/16-Algorithms.md)
+
+### SQL and PostgreSQL
+
+17. [SQL and PostgreSQL](interview/17-sql.md)
+18. [SQL JOIN](interview/18-sqlJoin.md)
 
 ## Автор
 
