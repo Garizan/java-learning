@@ -46,6 +46,7 @@
 17. [SQL and PostgreSQL](interview/17-sql.md)
 18. [SQL JOIN](interview/18-sqlJoin.md)
 19. [Aggregation](interview/19-aggregation.md)
+20. [Subqueries](interview/20-subqueries.md)
 ## Автор
 
 Fiodor Garizan
