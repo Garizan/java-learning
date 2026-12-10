@@ -47,6 +47,7 @@
 18. [SQL JOIN](interview/18-sqlJoin.md)
 19. [Aggregation](interview/19-aggregation.md)
 20. [Subqueries](interview/20-subqueries.md)
+21. [Indexes](interview/21-indexes.md)
 ## Автор
 
 Fiodor Garizan
