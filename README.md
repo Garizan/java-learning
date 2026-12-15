@@ -48,6 +48,7 @@
 19. [Aggregation](interview/19-aggregation.md)
 20. [Subqueries](interview/20-subqueries.md)
 21. [Indexes](interview/21-indexes.md)
+22. [Transactions](interview/22-transactions.md)
 ## Автор
 
 Fiodor Garizan
