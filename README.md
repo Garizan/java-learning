@@ -49,6 +49,7 @@
 20. [Subqueries](interview/20-subqueries.md)
 21. [Indexes](interview/21-indexes.md)
 22. [Transactions](interview/22-transactions.md)
+23. [JDBC](interview/23-jdbc.md)
 ## Автор
 
 Fiodor Garizan
